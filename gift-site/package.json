@@ -1,0 +1,8 @@
+{
+  "name": "photo-gift",
+  "private": true,
+  "type": "module",
+  "scripts": { "page": "node build.mjs", "dev": "node dev.mjs" },
+  "engines": { "node": "22.x" },
+  "dependencies": { "@vercel/blob": "3.0.1" }
+}

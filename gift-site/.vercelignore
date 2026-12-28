@@ -1,0 +1,4 @@
+.gifts
+dev.mjs
+build.mjs
+.env*

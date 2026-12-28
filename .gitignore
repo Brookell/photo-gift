@@ -1,0 +1,9 @@
+# only the photo gift is kept here; everything else in this folder stays on this computer
+/*
+!/.gitignore
+!/README.md
+!/docs/
+!/photo-gift.html
+!/gift-site/
+.DS_Store
+.env*
