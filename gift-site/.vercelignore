@@ -1,4 +1,5 @@
 .gifts
 dev.mjs
 build.mjs
+stats.html
 .env*
